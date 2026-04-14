@@ -1,0 +1,3 @@
+pip install openai sentence-transformers numpy
+
+pip install ragas neo4j sentence-transformers pymupdf openai datasets
